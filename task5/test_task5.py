@@ -1,4 +1,4 @@
-"""Task 5 – Correctness tests."""
+# Task 5 – Correctness tests.
 
 from __future__ import annotations
 

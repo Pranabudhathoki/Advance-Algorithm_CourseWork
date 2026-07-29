@@ -1,4 +1,4 @@
-"""Task 2 – Plot algorithm runtime vs graph size."""
+# Task 2 – Plot algorithm runtime vs graph size.
 
 from __future__ import annotations
 

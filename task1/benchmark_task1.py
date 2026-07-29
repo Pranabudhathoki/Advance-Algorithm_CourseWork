@@ -1,4 +1,4 @@
-"""Task 1 – Empirical benchmark for BST, AVL, Hash Table, and Min-Heap."""
+# Task 1 – Empirical benchmark for BST, AVL, Hash Table, and Min-Heap.
 
 from __future__ import annotations
 

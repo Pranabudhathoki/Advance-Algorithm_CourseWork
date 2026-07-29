@@ -1,4 +1,4 @@
-"""Task 3 – Correctness tests for all three algorithmic strategies."""
+# Task 3 – Correctness tests for all three algorithmic strategies.
 
 from hamiltonian import hamiltonian_cycle, hamiltonian_path
 from min_platforms import min_platforms

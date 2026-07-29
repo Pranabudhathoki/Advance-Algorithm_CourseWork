@@ -1,4 +1,4 @@
-"""Task 5 – Benchmark sequential vs concurrent BFS."""
+# Task 5 – Benchmark sequential vs concurrent BFS.
 
 from __future__ import annotations
 

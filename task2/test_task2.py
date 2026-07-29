@@ -1,4 +1,4 @@
-"""Task 2 – Correctness tests for graph algorithms."""
+# Task 2 – Correctness tests for graph algorithms.
 
 from bellman_ford import bellman_ford
 from dijkstra import dijkstra, reconstruct_path

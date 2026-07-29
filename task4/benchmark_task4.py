@@ -1,4 +1,4 @@
-"""Task 4 – Benchmark greedy FFD vs simulated annealing."""
+# Task 4 – Benchmark greedy FFD vs simulated annealing.
 
 from __future__ import annotations
 

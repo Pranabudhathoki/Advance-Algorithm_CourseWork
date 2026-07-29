@@ -1,4 +1,4 @@
-"""Task 4 – Multi-dimensional bin packing data models."""
+# Task 4 – Multi-dimensional bin packing data models.
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Task 4 – Plot solution quality and runtime comparisons."""
+# Task 4 – Plot solution quality and runtime comparisons.
 
 from __future__ import annotations
 

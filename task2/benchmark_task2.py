@@ -1,4 +1,4 @@
-"""Task 2 – Benchmark Dijkstra, Prim, and Bellman-Ford."""
+# Task 2 – Benchmark Dijkstra, Prim, and Bellman-Ford.
 
 from __future__ import annotations
 

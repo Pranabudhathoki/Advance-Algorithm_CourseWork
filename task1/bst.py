@@ -1,4 +1,4 @@
-"""Task 1 – Binary Search Tree for proximity-ordered city storage."""
+# Task 1 – Binary Search Tree for proximity-ordered city storage.
 
 from __future__ import annotations
 
@@ -68,3 +68,34 @@ class BST:
             return node
 
         self.root = _delete(self.root, key)
+
+
+# --- Driver Code (Execution Section) ---
+if __name__ == "__main__":
+    tree = BST()
+
+    # 1. Insert cities (key = distance in km)
+    tree.insert(12.5, "Kathmandu", 1000000)
+    tree.insert(5.2, "Lalitpur", 300000)
+    tree.insert(20.1, "Bhaktapur", 80000)
+
+    print("--- Testing BST ---")
+
+    # 2. Search test
+    search_key = 5.2
+    result = tree.search(search_key)
+    if result:
+        print(f"Found City at distance {search_key} km: {result.name} (Pop: {result.population})")
+    else:
+        print(f"City at distance {search_key} km not found.")
+
+    # 3. Delete test
+    print(f"Deleting city at distance {search_key} km...")
+    tree.delete(search_key)
+
+    # 4. Search again after deletion
+    result = tree.search(search_key)
+    if result:
+        print(f"Found City: {result.name}")
+    else:
+        print(f"City at distance {search_key} km successfully deleted!")

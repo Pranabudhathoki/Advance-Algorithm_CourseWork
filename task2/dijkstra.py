@@ -1,4 +1,4 @@
-"""Task 2 – Dijkstra's algorithm for shortest paths."""
+# Task 2 – Dijkstra's algorithm for shortest paths.
 
 from __future__ import annotations
 
@@ -35,3 +35,22 @@ def reconstruct_path(previous: dict[str, str | None], target: str) -> list[str]:
         current = previous[current]
     path.reverse()
     return path
+
+# --- Driver Code (Execution Section) ---
+if __name__ == "__main__":
+    # Create sample road graph
+    g = Graph(directed=False)
+    g.add_edge("Kathmandu", "Lalitpur", 5.0)
+    g.add_edge("Kathmandu", "Bhaktapur", 13.0)
+    g.add_edge("Lalitpur", "Pokhara", 200.0)
+    g.add_edge("Bhaktapur", "Pokhara", 180.0)
+    g.add_edge("Pokhara", "Chitwan", 85.0)
+
+    start_city = "Kathmandu"
+    distances, previous = dijkstra(g, start_city)
+
+    print(f"=== Shortest Paths from {start_city} ===")
+    for target_city, dist in distances.items():
+        path = reconstruct_path(previous, target_city)
+        path_str = " -> ".join(path)
+        print(f"To {target_city:10s} | Distance: {dist:5.1f} km | Path: {path_str}")

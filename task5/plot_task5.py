@@ -1,4 +1,4 @@
-"""Task 5 – Plot observed vs ideal speedup."""
+# Task 5 – Plot observed vs ideal speedup.
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Task 1 – Min-Heap for nearest-city priority access."""
+# Task 1 – Min-Heap for nearest-city priority access.
 
 from __future__ import annotations
 
@@ -41,3 +41,33 @@ class MinHeap:
                 self.data[index], self.data[smallest] = self.data[smallest], self.data[index]
                 index = smallest
         return minimum
+
+
+# --- Driver Code (Execution Section) ---
+if __name__ == "__main__":
+    heap = MinHeap()
+
+    # 1. Insert cities with their distances
+    print("--- Inserting Cities into Min-Heap ---")
+    cities = [
+        (25.4, "Pokhara"),
+        (5.2, "Lalitpur"),
+        (12.8, "Kathmandu"),
+        (3.1, "Bhaktapur"),
+        (18.9, "Chitwan"),
+    ]
+
+    for distance, name in cities:
+        print(f"Inserting {name} at {distance} km")
+        heap.insert(distance, name)
+
+    # Internal heap array structure view
+    print(f"\nInternal Heap Representation: {heap.data}\n")
+
+    # 2. Extract elements in priority order (smallest distance first)
+    print("--- Extracting Cities by Nearest Distance ---")
+    while heap.data:
+        extracted = heap.extract_min()
+        if extracted:
+            dist, name = extracted
+            print(f"Extracted Nearest City: {name} ({dist} km)")

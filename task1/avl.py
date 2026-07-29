@@ -1,4 +1,4 @@
-"""Task 1 – AVL Tree (self-balancing BST)."""
+# Task 1 – AVL Tree (self-balancing BST).
 
 from __future__ import annotations
 
@@ -108,3 +108,37 @@ class AVLTree:
             return self._rebalance(node)
 
         self.root = _delete(self.root, key)
+
+# --- Driver Code (Execution Section) ---
+if __name__ == "__main__":
+    avl = AVLTree()
+
+    # 1. Insert elements that would cause imbalance in a regular BST
+    print("--- Inserting Cities into AVL Tree ---")
+    avl.insert(10.0, "City A", 10000)
+    avl.insert(20.0, "City B", 20000)
+    avl.insert(30.0, "City C", 30000)  # Causes Left Rotation
+
+    # Root height check
+    if avl.root:
+        print(f"Root node: {avl.root.name} (Key: {avl.root.key})")
+        print(f"Tree height at root: {avl.root.height}")
+
+    # 2. Search test
+    target_key = 20.0
+    result = avl.search(target_key)
+    if result:
+        print(f"Found: {result.name} with key {result.key}")
+    else:
+        print(f"Key {target_key} not found.")
+
+    # 3. Deletion test
+    print(f"\nDeleting key {target_key}...")
+    avl.delete(target_key)
+
+    # 4. Search again
+    result = avl.search(target_key)
+    if result:
+        print(f"Found: {result.name}")
+    else:
+        print(f"Key {target_key} successfully deleted and tree rebalanced!")

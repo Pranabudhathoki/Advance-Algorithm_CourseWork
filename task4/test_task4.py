@@ -1,4 +1,4 @@
-"""Task 4 – Correctness tests."""
+# Task 4 – Correctness tests.
 
 from greedy_ffd import greedy_ffd
 from models import Item, solution_bin_count

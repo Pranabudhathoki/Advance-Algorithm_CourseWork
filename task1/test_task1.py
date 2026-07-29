@@ -1,4 +1,4 @@
-"""Task 1 – Quick correctness checks."""
+# Task 1 – Quick correctness checks.
 
 from avl import AVLTree
 from bst import BST

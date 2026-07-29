@@ -1,4 +1,4 @@
-"""Task 4 – Heuristic 1: Greedy First-Fit Decreasing."""
+# Task 4 – Heuristic 1: Greedy First-Fit Decreasing.
 
 from __future__ import annotations
 

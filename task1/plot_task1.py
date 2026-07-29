@@ -1,4 +1,4 @@
-"""Task 1 – Plot benchmark results for data structure comparison."""
+# Task 1 – Plot benchmark results for data structure comparison.
 
 from __future__ import annotations
 
